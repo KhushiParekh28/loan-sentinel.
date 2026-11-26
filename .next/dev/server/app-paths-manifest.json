@@ -1,0 +1,4 @@
+{
+  "/api/memo/route": "app/api/memo/route.js",
+  "/page": "app/page.js"
+}
