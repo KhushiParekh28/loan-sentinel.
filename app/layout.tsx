@@ -3,25 +3,9 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'LoanSentinel | Credit Risk Intelligence',
+  title: "LoanSentinel | Credit Risk Intelligence",
   description: 'Executive loan portfolio analytics, automated data health, credit risk modeling, and underwriting intelligence.',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+  icons: { icon: "/icon.svg" },
 }
 
 export const viewport: Viewport = {
