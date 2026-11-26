@@ -5,7 +5,6 @@ import './globals.css'
 export const metadata: Metadata = {
   title: 'LoanSentinel | Credit Risk Intelligence',
   description: 'Executive loan portfolio analytics, automated data health, credit risk modeling, and underwriting intelligence.',
-  generator: 'v0.app',
   icons: {
     icon: [
       {
